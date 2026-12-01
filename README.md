@@ -13,4 +13,38 @@ git clone URL    // for clone github repo in your local system
 
 Get-ChildItem   //list of repo files
 
-pwd  // for location f
+pwd  // for location 
+
+git add README.md    //for adding it
+
+git commit -m "feat: First change to readme.md file"  // for commit the changes
+
+git push    // for pushing your commit or files to github
+
+ git log --oneline  //for checking commit history
+
+git branch -a // for checking how many branch do you have in repo 
+
+# you can create a branch from github ui  or from terminal
+ 
+ // if you created a branch from github ui then you have to fetch it to local systme by using this command
+
+ git fetch   //fetch branch
+
+ // you can create a branch using terminal by using this command
+
+ git branch my_first_custom_branch  // for creating branch
+
+ git checkout my_first_custom_branch   // for switching branch
+
+ git branch -c my_first_custom_branch  //for creating and switching together
+
+ git push -u origin my_first_custom_branch  //you can push your branch to github
+
+ls   //it shows list of files
+
+New-Item my_new_file_in_branch.py -ItemType File   //for creating file in active branch
+
+git add my_new_file_in_branch.py //for uploading to github. after it we have to commit and then git push   to push on to github.
+
+# how to make pull request from main branch
