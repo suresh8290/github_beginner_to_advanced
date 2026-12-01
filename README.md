@@ -48,11 +48,10 @@ New-Item my_new_file_in_branch.py -ItemType File   //for creating file in active
 git add my_new_file_in_branch.py //for uploading to github. after it we have to commit and then git push   to push on to github.
 
 # how to make pull request from main branch
-<<<<<<< HEAD
-=======
+
 from main branch we can pull ,, and assign reviewer or we can do it self,, then merge request.
 
 # git reset
 
 git reset or git reset --mixed    // both are same --mixed is default
->>>>>>> 0f5099c (feature1: readme file added)
+
