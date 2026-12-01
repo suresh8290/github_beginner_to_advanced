@@ -55,3 +55,4 @@ from main branch we can pull ,, and assign reviewer or we can do it self,, then 
 
 git reset or git reset --mixed    // both are same --mixed is default
 
+while reseting any commit or changing your branch maintain focus.
